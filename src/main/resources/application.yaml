@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: productapi
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/productdb?useSSL=false&serverTimezone=UTC
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update   # use create for first time, update for development
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    database-platform: org.hibernate.dialect.MySQL8Dialect
+
+jwt:
+  secret: Z3V4c1NqWkZyR2hQb1F1eHhJdU9lWnJ4V1p2T1FqV3pYbXlNd2VYc1Q=
+  access-token-expiration: 900000
+  refresh-token-expiration: 604800000  # 7 days
