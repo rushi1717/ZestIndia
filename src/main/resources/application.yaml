@@ -4,8 +4,8 @@ spring:
 
   datasource:
     url: jdbc:mysql://localhost:3306/productdb?useSSL=false&serverTimezone=UTC
-    username: root
-    password: root
+    username: ur-username
+    password: ur-password
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
@@ -18,6 +18,6 @@ spring:
     database-platform: org.hibernate.dialect.MySQL8Dialect
 
 jwt:
-  secret: Z3V4c1NqWkZyR2hQb1F1eHhJdU9lWnJ4V1p2T1FqV3pYbXlNd2VYc1Q=
+  secret: jwt-secret
   access-token-expiration: 900000
   refresh-token-expiration: 604800000  # 7 days
