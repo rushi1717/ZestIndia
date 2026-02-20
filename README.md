@@ -65,7 +65,7 @@ com.productapi
 ## ▶️ Run Locally
 
 ### 1️⃣ Clone Repository
-git clone https://github.com/YOUR_USERNAME/product-api.git
+git clone [https://github.com/rushi1717/ZestIndia.git]
 
 cd product-api
 
